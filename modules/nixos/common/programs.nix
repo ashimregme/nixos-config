@@ -8,5 +8,17 @@
       enable = true;
       package = pkgs.gnomeExtensions.gsconnect;
     };
+
+    # for AntiGravity
+    nix-ld = {
+      enable = true;
+      libraries = with pkgs; [
+        stdenv.cc.cc.lib
+        zlib
+        openssl
+        curl
+        icu
+      ];
+    };
   };
 }

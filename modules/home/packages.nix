@@ -40,6 +40,7 @@
     unstable.lmstudio
     unstable.filezilla
     unstable.proton-vpn
+    unstable.antigravity
     # development - end
   ];
 }
