@@ -34,7 +34,7 @@ in
           "thunderbird.desktop"
           "veracrypt.desktop"
           "org.gnome.DejaDup.desktop"
-          "jetbrains-idea.desktop"
+          "intellij-idea.desktop"
           "guake.desktop"
           "gimp.desktop"
           "org.qbittorrent.qBittorrent.desktop"

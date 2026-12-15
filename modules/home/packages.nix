@@ -34,7 +34,7 @@
     cheese
 
     # development - start
-    unstable.jetbrains.idea
+    unstable.intellij-idea
     unstable.vscode
     unstable.postman
     unstable.lmstudio

@@ -16,8 +16,8 @@
     source = "${pkgs.guake}/share/applications/guake.desktop";
   };
 
-  xdg.configFile."autostart/jetbrains-idea.desktop" = {
+  xdg.configFile."autostart/intellij-idea.desktop" = {
     enable = true;
-    source = "${pkgs.unstable.jetbrains.idea}/share/applications/jetbrains-idea.desktop";
+    source = "${pkgs.unstable.intellij-idea}/share/applications/intellij-idea.desktop";
   };
 }
