@@ -2,7 +2,7 @@
   "appindicator"
   "control-monitor-brightness-and-volume-with-ddcutil"
   "gsconnect"
-  "hibernate-status-button"
+  "hibernate-power-menu"
   "just-perfection"
   "auto-move-windows"
 ]

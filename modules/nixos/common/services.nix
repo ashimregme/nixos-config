@@ -4,7 +4,7 @@
   services = {
     printing.enable = false;
     libinput.enable = true;
-    journald.storage = "volatile";
+    journald.settings.Journal.Storage = "volatile";
 
     openssh.enable = true;
     logrotate.checkConfig = false;
